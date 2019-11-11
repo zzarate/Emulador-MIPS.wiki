@@ -3,7 +3,7 @@ Primeiro você precisa ter o arquivo executável java, para isso na sessão de r
 
 Digite "java -jar" seguido do nome do arquivo (Ex.: Emulador-mips-v0.7-alpha.jar), em seguida o nome do arquivo binário da seção de texto do seu programa e do arquivo da seção de dados, nessa ordem respectivamente. Caso inverta a ordem seu programa não será executado.
 
-Ex. de comando: "`java -jar Emulador-mips-v0.7-alpha.jar arquivo_text.bin arquivo_data.bin`" 
+Ex. de comando: `java -jar Emulador-mips-v0.7-alpha.jar arquivo_text.bin arquivo_data.bin`
 
 No final da execução do programa, será impresso na tela, os valores dos registradores e de todas as posições na memoria.
 
